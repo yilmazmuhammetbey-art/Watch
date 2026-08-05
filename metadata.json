@@ -1,0 +1,6 @@
+{
+  "name": "Saat Borsası",
+  "description": "Komisyonsuz, esnaf dostu ve yapay zeka destekli saat pazar yeri uygulaması. Saat eksperliği, fiyat analizi ve dolandırıcılık tespiti özellikleri sunar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

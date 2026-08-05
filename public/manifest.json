@@ -1,0 +1,75 @@
+{
+  "id": "saatborsasi-pwa-app",
+  "name": "Saat Borsası - Lüks Saat Pazar Yeri",
+  "short_name": "Saat Borsası",
+  "description": "Lüks Saat Pazar Yeri, Eksper İhbarı ve Koleksiyon Yönetimi Platformu",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#2D3436",
+  "theme_color": "#2D3436",
+  "categories": ["shopping", "lifestyle", "business"],
+  "lang": "tr",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192-maskable.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "type": "image/png",
+      "sizes": "1080x1920",
+      "form_factor": "narrow",
+      "label": "Saat Borsası Mobil Pazar Yeri"
+    },
+    {
+      "src": "/screenshot-desktop.png",
+      "type": "image/png",
+      "sizes": "1920x1080",
+      "form_factor": "wide",
+      "label": "Saat Borsası Masaüstü Görünümü"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "İlan Ekle",
+      "short_name": "İlan Ver",
+      "description": "Yeni saat satış ilanı yayınla",
+      "url": "/?action=add_listing",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Koleksiyonum",
+      "short_name": "Koleksiyon",
+      "description": "Saat kutusu ve portföy değerini incele",
+      "url": "/?action=collection",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
